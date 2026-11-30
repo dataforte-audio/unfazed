@@ -1,0 +1,59 @@
+{
+  "$comment": "Source of truth for the Unfazed presets. Edit this file and run 'make presets' to regenerate plugins/Unfazed/Presets.hpp (DPF programs, exported to LV2 presets.ttl/manifest.ttl and to VST3/CLAP). Parameter order must match the Parameters enum in DistrhoPluginInfo.h (speed, depth, regen); program 0 must equal 'defaults'. SPEED and DEPTH are pot positions 0..10 (5 = 12 o'clock, one hour = 1.0); REGEN is 0 = SCRIPT (no feedback), 1 = BLOCK (22k), 2 = MORE (18k).",
+  "parameters": ["speed", "depth", "regen"],
+  "integers": ["regen"],
+  "ranges": {
+    "speed": [0.0, 10.0],
+    "depth": [0.0, 10.0],
+    "regen": [0.0, 2.0]
+  },
+  "defaults": {
+    "speed": 2.0,
+    "depth": 10.0,
+    "regen": 0.0
+  },
+  "presets": [
+    {
+      "name": "Classic EVH - SPEED 9:00, Script (manual)",
+      "values": { "speed": 2.0, "depth": 10.0, "regen": 0.0 },
+      "artist": "Eddie Van Halen",
+      "source": "MXR EVH90 instructions, SAMPLE SETTINGS: 'CLASSIC EVH - Speed knob to 9:00, Script switch in (Script logo mode)'"
+    },
+    {
+      "name": "EVH live - SPEED 10:00, Script",
+      "values": { "speed": 3.0, "depth": 10.0, "regen": 0.0 },
+      "artist": "Eddie Van Halen",
+      "source": "Guitar World, February 2016 rig settings: 'EVH Phase 90: Speed - 10 o'clock; Script switch - On'; Eddie in Guitar World: 'I used it with the control set between 9 and 10 o'clock'"
+    },
+    {
+      "name": "Pseudo Leslie - SPEED 12:00, Script (manual)",
+      "values": { "speed": 5.0, "depth": 10.0, "regen": 0.0 },
+      "source": "MXR EVH90 instructions, SAMPLE SETTINGS: 'PSEUDO LESLIE - Set Speed knob to 12:00, Script switch in'"
+    },
+    {
+      "name": "Block logo - modern crunch",
+      "values": { "speed": 5.0, "depth": 10.0, "regen": 1.0 },
+      "source": "Dunlop's description of the EVH90 block-logo mode: feedback in circuit, 'light harmonic distortion ... more accentuated swoosh'"
+    },
+    {
+      "name": "Trower swirl - SPEED 2:00, Block",
+      "values": { "speed": 7.0, "depth": 10.0, "regen": 1.0 },
+      "source": "Eddie Van Halen in Guitar World (the friend whose Phase 90 he first heard played Robin Trower covers with the Speed 'around two o'clock'); Guitar World's tip that the block logo suits that chewier sound"
+    },
+    {
+      "name": "Hot regen - the 18k position",
+      "values": { "speed": 5.0, "depth": 10.0, "regen": 2.0 },
+      "source": "Aion FX Zenith: regen position II (18k) is 'slightly more intense than the block mode' - our third switch position"
+    },
+    {
+      "name": "Slow shimmer - SPEED 7:00",
+      "values": { "speed": 0.5, "depth": 10.0, "regen": 1.0 },
+      "source": "house setting: slowest sweep with block feedback"
+    },
+    {
+      "name": "Half depth - subtle script",
+      "values": { "speed": 2.5, "depth": 6.0, "regen": 0.0 },
+      "source": "house setting for the DEPTH control (the stock pedal has no depth): half swing around the same bias point"
+    }
+  ]
+}
