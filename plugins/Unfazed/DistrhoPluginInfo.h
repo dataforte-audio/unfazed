@@ -25,7 +25,7 @@
 #define DISTRHO_PLUGIN_USES_MODGUI        1
 #define DISTRHO_PLUGIN_USES_CUSTOM_MODGUI 1
 
-#define DISTRHO_PLUGIN_LV2_CATEGORY    "lv2:ModulationPlugin"
+#define DISTRHO_PLUGIN_LV2_CATEGORY    "lv2:ModulatorPlugin"
 #define DISTRHO_PLUGIN_VST3_CATEGORIES "Fx|Modulation|Mono"
 #define DISTRHO_PLUGIN_CLAP_FEATURES   "audio-effect", "modulation", "phaser", "mono"
 
