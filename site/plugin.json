@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dataforte-audio/site-spec/v1/plugin.schema.json",
+  "schema_version": 1,
+  "id": "unfazed",
+  "name": "Unfazed",
+  "tagline": "Four JFET stages, the block-logo regen, and the real LFO",
+  "categories": [
+    "modulation"
+  ],
+  "tags": [
+    "phaser",
+    "jfet",
+    "eddie-van-halen",
+    "phase-90"
+  ],
+  "features": [
+    "JFET modelled as a voltage-controlled resistor with its pinch-off limit",
+    "Regen from the last stage into the second, as the traced unit routes it",
+    "Schmitt-trigger RC LFO: 0.14–9.8 Hz, exponential and asymmetric",
+    "Script, Block and More regen positions, plus a DEPTH control"
+  ],
+  "based_on": {
+    "circuit": "Phase 90 / EVH90",
+    "year": 1974,
+    "maker": "MXR",
+    "note": "The block-logo circuit with the EVH90's Script switch, after the Aion FX trace and published control-voltage measurements."
+  },
+  "status": "stable",
+  "hero": "images/hero.png",
+  "hero_alt": "Unfazed at its default settings",
+  "gallery": [],
+  "demos": [],
+  "presets_file": "presets.json",
+  "attribution": [
+    {
+      "name": "DPF",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/DISTRHO/DPF"
+    },
+    {
+      "name": "Faust",
+      "license": "GPL-2.0-or-later",
+      "url": "https://faust.grame.fr"
+    }
+  ],
+  "links": {}
+}
