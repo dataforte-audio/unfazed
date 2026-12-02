@@ -143,7 +143,8 @@ test-ui: ttl
 	  click:160,460 expect:5=1 \
 	  resize:640x1080 size:640x1080 shot:$(UI_SHOTS)/640x1080.png \
 	  resize:400x300 shot:$(UI_SHOTS)/400x300-letterbox.png \
-	  click:160,460 expect:5=0
+	  click:160,460 expect:5=0 \
+	  program:0,1 shot:$(UI_SHOTS)/preset.png
 
 # CLAP: load through the factory, activate, process, list parameters
 test-clap: ttl
